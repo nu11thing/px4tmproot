@@ -5,17 +5,18 @@ Source code of those apk: https://gitlab.com/vanshsantoshi/DirtyCloneAndroid (tr
 Apk was tested on a Google Pixel 4 with locked bootloader (thanks to a certain V carrier) and confirmed getting temporary root shell<br>
 
 How to use:<br>
-1: Push live_setup_safe.sh, magisk, magiskpolicy, busybox into the phone:<br>
+1: Install Magisk with the apk provided<br>
+2: Push live_setup_safe.sh, magisk, magiskpolicy, busybox into the phone:<br>
 adb shell mkdir -p /data/local/tmp/magisk<br>
 adb push magisk magiskpolicy busybox /data/local/tmp/magisk/<br>
 adb push live_setup_safe.sh /data/local/tmp/magisk/<br>
 adb shell chmod 755 /data/local/tmp/magisk/*<br>
 Optional:<br>
 adb push magiskinit util_functions.sh /data/local/tmp/magisk/<br>
-2: Gains temproot shell via the apk provided.<br>
-3: Runs a dry check, after confirmed everything runs fine then run the script:<br>
+3: Gains temproot shell via the apk provided.<br>
+4: Runs a dry check, after confirmed everything runs fine then run the script:<br>
 Check:<br>
 nsenter -t 1 -m -- /system/bin/sh /data/local/tmp/magisk/live_setup_safe.sh check <br>
 Active:<br>
 nsenter -t 1 -m -- /system/bin/sh /data/local/tmp/magisk/live_setup_safe.sh<br>
-4: Force stop Magisk, then reopen it. You should see that Magisk is running.
+5: Force stop Magisk, then reopen it. You should see that Magisk is running.
