@@ -20,3 +20,5 @@ nsenter -t 1 -m -- /system/bin/sh /data/local/tmp/magisk/live_setup_safe.sh chec
 Active:<br>
 nsenter -t 1 -m -- /system/bin/sh /data/local/tmp/magisk/live_setup_safe.sh<br>
 5: Force stop Magisk, then reopen it. You should see that Magisk is running.
+
+BIG NOTE: THIS IS UNTESTED AND MIGHT NOT WORK.
