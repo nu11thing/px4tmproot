@@ -2,8 +2,14 @@ Note: this repo does NOT contain any kind of code, this was supposed to be a arc
 Another note: ONLY THE APK WORKS AND GAINS TEMPORARY ROOT SHELL.<br>
 The apk provided comes from [here](https://mega.nz/folder/3iRAHRJT#aYN4kce3c-QZlty4D_wZ7w) <br>
 Source code of those apk: https://gitlab.com/vanshsantoshi/DirtyCloneAndroid (trust me bro)<br>
+
+
 Apk was tested on a Google Pixel 4 with locked bootloader (thanks to a certain V carrier) and confirmed getting temporary root shell (NOT Magisk root)<br>
+
+
 BIG NOTE: THIS IS NOT WORKING AT THE MOMENT.<br>
+
+
 How to use:<br>
 1: Install Magisk with the apk provided<br>
 2: Push live_setup_safe.sh, magisk, magiskpolicy, busybox into the phone:<br>
