@@ -3,7 +3,7 @@ Another note: THE live_setup_safe.sh IS UNTESTED AND VIBECODED. I WILL NOT BE RE
 The apk provided comes from [here](https://mega.nz/folder/3iRAHRJT#aYN4kce3c-QZlty4D_wZ7w) <br>
 Source code of those apk: https://gitlab.com/vanshsantoshi/DirtyCloneAndroid (trust me bro)<br>
 Apk was tested on a Google Pixel 4 with locked bootloader (thanks to a certain V carrier) and confirmed getting temporary root shell<br>
-
+BIG NOTE: THIS IS UNTESTED AND MIGHT NOT WORK.<br>
 How to use:<br>
 1: Install Magisk with the apk provided<br>
 2: Push live_setup_safe.sh, magisk, magiskpolicy, busybox into the phone:<br>
